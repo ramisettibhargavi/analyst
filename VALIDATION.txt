@@ -1,0 +1,19 @@
+combined/Bhargavi_Seven_Dashboards.pbip: 7 page(s), 63 visuals, field references and bounds pass
+projects/06_Wine_Quality_Prediction/06_Wine_Quality_Prediction.pbip: 1 page(s), 9 visuals, field references and bounds pass
+projects/07_Fraud_Detection/07_Fraud_Detection.pbip: 1 page(s), 9 visuals, field references and bounds pass
+projects/03_Data_Cleaning/03_Data_Cleaning.pbip: 1 page(s), 9 visuals, field references and bounds pass
+projects/02_Customer_Segmentation/02_Customer_Segmentation.pbip: 1 page(s), 9 visuals, field references and bounds pass
+projects/04_Sentiment_Analysis/04_Sentiment_Analysis.pbip: 1 page(s), 9 visuals, field references and bounds pass
+projects/05_House_Price_Prediction/05_House_Price_Prediction.pbip: 1 page(s), 9 visuals, field references and bounds pass
+projects/01_Retail_Sales/01_Retail_Sales.pbip: 1 page(s), 9 visuals, field references and bounds pass
+
+Checked source JSON parse, report/model links, visual field references, chart bounds, embedded compressed data roundtrip, KPI calculations and source snapshot provenance. Desktop application rendering, refresh and DAX evaluation not tested; do not treat as verified PBIX.
+
+AUTHORED | 01_Retail_Sales | 1 raw M query scripts and embedded raw-input M; prepared expected outputs included; Desktop execution unverified
+PASS | 02_Customer_Segmentation | 7 code cells executed locally | Power BI prepared CSVs agree with fresh notebook exports
+AUTHORED | 03_Data_Cleaning | 3 raw M query scripts and embedded raw-input M; prepared expected outputs included; Desktop execution unverified
+PASS | 04_Sentiment_Analysis | 7 code cells executed locally | Power BI prepared CSVs agree with fresh notebook exports
+PASS | 05_House_Price_Prediction | 6 code cells executed locally | Power BI prepared CSVs agree with fresh notebook exports
+PASS | 06_Wine_Quality_Prediction | 6 code cells executed locally | Power BI prepared CSVs agree with fresh notebook exports
+PASS | 07_Fraud_Detection | 6 code cells executed locally | Power BI prepared CSVs agree with fresh notebook exports
+Local Python execution used the versions in requirements.txt. Browser Colab, native Power BI Desktop and GitHub publishing were not performed.

@@ -1,0 +1,101 @@
+[
+  {
+    "project": "Retail sales intelligence",
+    "cards": {
+      "Total Revenue": "INR 6,448,600",
+      "Total Orders": "1,800",
+      "Customers": "562",
+      "Avg Order Value": "INR 3,583"
+    },
+    "source_rows": {
+      "Retail": 1800
+    }
+  },
+  {
+    "project": "Customer segmentation",
+    "cards": {
+      "Segmented Customers": "420",
+      "Avg Recency (days)": "27.9",
+      "Avg Orders": "6.2",
+      "Avg Historical Spend": "1,079.05"
+    },
+    "source_rows": {
+      "Segments": 420,
+      "ClusterTests": 7
+    }
+  },
+  {
+    "project": "Data quality & cleaning",
+    "cards": {
+      "Clean Rows": "350",
+      "Duplicates Removed": "10",
+      "Unknown Join Dates": "1",
+      "Salary Outliers": "1"
+    },
+    "source_rows": {
+      "Employees": 350,
+      "QualityIssues": 5,
+      "Audit": 9
+    }
+  },
+  {
+    "project": "Customer review sentiment",
+    "cards": {
+      "Reviews": "1,296",
+      "Positive Share": "33.7%",
+      "Negative Share": "34.2%",
+      "Sentiment Test Macro F1": "93.7%"
+    },
+    "source_rows": {
+      "Reviews": 1296,
+      "SentimentModels": 2,
+      "SentimentTest": 1,
+      "ReviewErrors": 16
+    }
+  },
+  {
+    "project": "House price prediction",
+    "cards": {
+      "Houses": "1,200",
+      "Median Price": "INR 7,272,914",
+      "RMSE (INR)": "INR 443,488",
+      "R Squared": "0.972"
+    },
+    "source_rows": {
+      "Houses": 1200,
+      "HousePredictions": 240,
+      "HouseMetrics": 4
+    }
+  },
+  {
+    "project": "Wine quality prediction",
+    "cards": {
+      "Samples": "1,800",
+      "Avg Quality": "5.6",
+      "Avg Alcohol": "10.4",
+      "Wine Test Macro F1": "55.3%"
+    },
+    "source_rows": {
+      "Wine": 1800,
+      "WineModels": 3,
+      "WineTest": 1,
+      "WineFeatures": 11,
+      "WinePredictions": 360
+    }
+  },
+  {
+    "project": "Credit card fraud review",
+    "cards": {
+      "Transactions": "20,000",
+      "Fraud Cases": "300",
+      "Fraud Rate": "1.50%",
+      "Median Amount": "73.69"
+    },
+    "source_rows": {
+      "Transactions": 20000,
+      "FraudModels": 2,
+      "FraudTest": 1,
+      "FraudPredictions": 4000
+    }
+  }
+]
